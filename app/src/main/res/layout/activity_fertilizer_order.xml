@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Fertilizer Name -->
+    <TextView
+        android:id="@+id/textFertilizerName"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Fertilizer: "
+    android:textSize="18sp"
+    android:textStyle="bold"
+    android:layout_marginBottom="8dp"/>
+
+    <!-- Availability Status -->
+    <TextView
+        android:id="@+id/textAvailability"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Availability: Available"
+    android:textSize="16sp"
+    android:layout_marginBottom="8dp"/>
+
+    <!-- Input for number of kg -->
+    <EditText
+        android:id="@+id/editKg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter number of kg"
+        android:inputType="number"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Button to calculate total price -->
+    <Button
+        android:id="@+id/buttonCalculate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculate"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- TextView to display the calculated total price -->
+    <TextView
+        android:id="@+id/textTotalPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Price: ₹0"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Button to confirm the order -->
+    <Button
+        android:id="@+id/buttonOrder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order"/>
+
+</LinearLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:elevation="4dp"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="MSC"
+        app:titleTextColor="@android:color/white">
+        <!-- Language switcher button on the right side of toolbar -->
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D3D3D3"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/buttonCSC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CSC"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="150dp" />
+
+    <Button
+        android:id="@+id/buttonVehicles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vehicles"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/buttonGodown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Godown"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/buttonColdStorage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cold Storage"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/buttonBDA"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Business Diversification Activities"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
+</LinearLayout>

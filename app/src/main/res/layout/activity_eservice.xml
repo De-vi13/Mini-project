@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".HomeActivity">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:elevation="4dp"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="CSC"
+        app:titleTextColor="@android:color/white">
+        <!-- Language switcher button on the right side of toolbar -->
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <Button
+        android:id="@+id/buttonIncomeCertificate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Income Certificate"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/buttonCommunityCertificate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Community Certificate" />
+
+</LinearLayout>
+</LinearLayout>

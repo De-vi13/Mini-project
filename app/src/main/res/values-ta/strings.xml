@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PACS Pro</string>
+    <string name="login_hint_username">மொபைல் எண்</string>
+    <string name="login_hint_password">கடவுச்சொல்</string>
+    <string name="login_button_text">உள்நுழைக</string>
+    <string name="not_a_member_text">உறுப்பினர் இல்லையா?  இங்கு பதிவு செய்யவும்</string>
+    <string name="language_switcher_text">மொழி</string>
+
+    <!-- Registration page strings -->
+    <string name="register_hint_member_id">உறுப்பினர் அடையாள எண்</string>
+    <string name="register_hint_mobile_no">மொபைல் எண்</string>
+    <string name="register_hint_password">கடவுச்சொல்</string>
+    <string name="register_button_text">பதிவு செய்யவும்</string>
+    <string name="registration_success_message">பதிவு வெற்றியுடன் முடிந்தது!</string>
+    <string name="go_to_login_text">உள்நுழைய </string>
+
+    <!-- Home Page-->
+
+    <string name="deposit">சேமிப்பு</string>
+    <string name="input">உள்ளீடு</string>
+    <string name="loan">கடன்</string>
+    <string name="msc">MSC</string>
+    <string name="pds">PDS</string>
+    <string name="governance">ஆட்சி</string>
+
+</resources>
